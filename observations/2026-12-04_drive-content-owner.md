@@ -2,6 +2,7 @@
 date: 2026-12-04
 trigger: gap
 target: NAMING.md
+resolved: 7090600
 ---
 
 - **Doing:** extending the 2026-11-24 repository restructure to the Drive folders `08_engineering/` and `10_data/`, where SOT sensor hardware, the DigiTac dataset and the sot-bubble sessions sat under the `soar-touch` and `soar-ndt` program folders.
