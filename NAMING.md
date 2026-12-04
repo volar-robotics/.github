@@ -53,7 +53,9 @@ and variables; YAML and JSON keys; environment variables as `SCREAMING_SNAKE`.
 - Top-level `NN_function/` folders are frozen (`00_inbox`, `01_corporate` … `10_data`). The wiki
   Source Map resolves against them. The numeric prefix is a sort key and the one
   exception to the separator law.
-- Subfolders are the slug.
+- Subfolders are the slug of the content's owner, chosen as for a repository:
+  material that outlives one program files under its platform's or technology's
+  slug, and a program's slug holds what that program alone produces.
 - Files follow the separator law, corrected at filing time:
   `GCITD0007594019.pdf` → `2026-09-09_google-workspace_invoice.pdf`.
 - An external identifier of record survives as a trailing field:
