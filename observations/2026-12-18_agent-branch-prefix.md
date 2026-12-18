@@ -2,6 +2,7 @@
 date: 2026-12-18
 trigger: contradiction
 target: NAMING.md
+resolved: 2a60c0add14b4d201feba7868692596229cf5250
 ---
 
 - **Doing:** Starting a branch in a personal repository for a Raspberry Pi home
