@@ -162,6 +162,11 @@ the top of [AGENTS.md](AGENTS.md).
 - Establish whether a destination is public before writing to it. Public means
   a public repository, the website, a published artifact, a Drive file shared
   outside the org, and any Slack channel carrying the external-member prefix.
+- A third-party service that receives a query or upload (web search, an
+  external model, a translation or summarizing tool) is a destination.
+  Unfiled invention details, interviewee names and contacts, and material
+  under NDA never enter it. Other internal material enters it only on an
+  account whose terms exclude training on it.
 - Nothing in a public place names a client, counterparty, prospect, funding
   call applied to, contract term, price, or unreleased product. Examples there
   take a placeholder. A Volar product that is already published is not a
