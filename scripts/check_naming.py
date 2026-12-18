@@ -17,7 +17,7 @@ EXEMPT_FILES = {
 }
 COMMIT_TYPES = "feat|update|fix|lint|chore|refactor"
 COMMIT_RE = re.compile(rf"^({COMMIT_TYPES})\([a-z0-9._/-]+\): \S.*[^.]$")
-BRANCH_RE = re.compile(rf"^(({COMMIT_TYPES})|claude)/[a-z0-9-]+$")
+BRANCH_RE = re.compile(rf"^({COMMIT_TYPES})/[a-z0-9-]+$")
 SNAKE_RE = re.compile(r"^[a-z0-9_]+$")
 BAD_DATE_RE = re.compile(r"(?<!\d)(19|20)\d{6}(?!\d)")
 # A trailing " 2" or "(2)" is a download duplicate; "_2026" is a year field and legitimate.
@@ -83,7 +83,7 @@ def main():
 
     branch = os.environ.get("BRANCH_NAME", "")
     if branch and branch != "main" and not BRANCH_RE.match(branch):
-        failures.append((branch, f"branch must be <{COMMIT_TYPES}|claude>/<kebab-slug>"))
+        failures.append((branch, f"branch must be <{COMMIT_TYPES}>/<kebab-slug>"))
 
     title = os.environ.get("PR_TITLE", "")
     if title and not COMMIT_RE.match(title):

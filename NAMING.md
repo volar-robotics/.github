@@ -34,7 +34,7 @@ and variables; YAML and JSON keys; environment variables as `SCREAMING_SNAKE`.
   or funding-call repository depends on it at a pinned version and does not
   copy it. A repository serving the whole organization, not one slug, takes the
   kebab name of its function: `automation`, `design`, `website`.
-- Branch: `<type>/<kebab-slug>`. `claude/` is reserved for agents; default `main`.
+- Branch: `<type>/<kebab-slug>`, whoever opens it; default `main`.
 - Commit and PR title: `<type>(<scope>): <description>`, imperative, lowercase,
   no trailing period. Types: `feat | update | fix | lint | chore | refactor`.
   Scope is the primary affected directory.
