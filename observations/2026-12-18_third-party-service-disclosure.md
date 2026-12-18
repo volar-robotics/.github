@@ -2,6 +2,7 @@
 date: 2026-12-18
 trigger: gap
 target: BEHAVIOR.md
+resolved: 3ae22c7
 ---
 
 - **Doing:** reviewing a startup-mentoring deck on AI use (its slide on what must not enter a chatbot) against the standards.
