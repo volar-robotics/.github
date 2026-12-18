@@ -71,7 +71,7 @@ and variables; YAML and JSON keys; environment variables as `SCREAMING_SNAKE`.
   whose source is none of the types above (a report, a readme, a diary, a call
   document, a standard) takes no prefix either: it is the canonical slug of its
   program, product, client, platform, funding call or standard, then its topic,
-  as one kebab field (`soar-ndt-report-1-plan.md`, `tt-lazio-call.md`).
+  as one kebab field (`soar-ndt-report-1-plan.md`, `acme-oc2-call.md`).
 - After the prefix the remainder is one kebab field
   (`bom_minithex-recommended-diff.md`); a trailing date or year stays its own
   field (`paper_cordova-bulens_2023.md`).

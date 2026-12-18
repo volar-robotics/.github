@@ -5,7 +5,7 @@ target: AGENTS.md
 resolved: de6234f
 ---
 
-- **Doing:** adding a `CLAUDE.md` with an `AGENTS.md` symlink to `tt-lazio`, then checking
+- **Doing:** adding a `CLAUDE.md` with an `AGENTS.md` symlink to a funding-call repository, then checking
   whether Claude Code reads `AGENTS.md`.
 - **Hit:** "A repository `CLAUDE.md` specializes these files for one repository and never
   restates them." Claude Code reads `AGENTS.md` only where no `CLAUDE.md` exists in the
