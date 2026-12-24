@@ -58,6 +58,16 @@
   document long enough to need navigation, such as a report, splits its
   sections into `contents/`. Never redefine standard commands.
 
+## Repository contents
+
+Track source, dependency versions, configuration, tests, and reproducibility
+material in Git, including figure-generation scripts, small test fixtures, and
+manifests identifying externally stored inputs. Keep raw and processed datasets,
+recordings, model checkpoints, caches, and transient build outputs in Drive or
+dedicated storage. Reference external inputs by immutable version or checksum.
+Final document PDFs and generated assets may be tracked when needed for
+publication, review, or use without rebuilding.
+
 ## .gitignore
 ```
 # OS / editor
