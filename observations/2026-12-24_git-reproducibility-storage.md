@@ -2,6 +2,7 @@
 date: 2026-12-24
 trigger: gap
 target: CODING.md
+resolved: 5488c3bb65a6a6ef90f515015399edfcec74eabc
 ---
 
 - **Doing:** defining repository contents alongside the company naming update.
