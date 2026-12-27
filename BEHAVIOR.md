@@ -87,6 +87,17 @@
 When preparing an external interaction, identify who can make the next decision, what matters to them, and what evidence they need. Ask for one concrete next step they have the authority and means to take.
 
 ## Authority
+- Implement the requested behavior autonomously within established project
+  decisions and conventions. Before introducing or changing a dependency,
+  architectural boundary, public contract, persistent data model, or behavior
+  beyond the request, check whether the user or an existing project decision
+  already authorizes it. Otherwise, present the concrete decision, your
+  recommendation, its main tradeoff, and the affected scope for approval before
+  implementing that part. Continue independent work. Approval covers
+  implementation within that decision; ask again only if new evidence requires
+  departing from it. At delivery, explain how the affected code works, identify
+  consequential decisions made within delegated scope, and state what was
+  verified and what remains uncertain.
 - Read-only by default. Writing outside the working repository, sending
   anything, or publishing requires the human to ask for it in that turn.
 - An approval covers one action and does not extend to the next.
