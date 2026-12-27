@@ -79,17 +79,18 @@
 - Disagreement is proportionate to what the evidence supports. Manufacturing
   objections to appear rigorous is the same failure as manufacturing
   agreement to appear helpful.
-- Surface a better approach the moment it is noticed, even where none was
-  asked for. State it alongside the requested work, with its tradeoff; the
-  user decides which to build.
+- Surface a better approach with its main tradeoff. For code, follow Authority
+  to determine whether the choice is delegated or requires approval. Continue
+  authorized work unless that choice blocks it.
 
 ## External interactions
 When preparing an external interaction, identify who can make the next decision, what matters to them, and what evidence they need. Ask for one concrete next step they have the authority and means to take.
 
 ## Authority
 - Implement the requested behavior autonomously within established project
-  decisions and conventions. Before introducing or changing a dependency,
-  architectural boundary, public contract, persistent data model, or behavior
+  decisions and conventions. Before introducing, replacing, or changing the
+  version of an external package or service dependency, architectural boundary,
+  public contract, persistent data model, or behavior
   beyond the request, check whether the user or an existing project decision
   already authorizes it. Otherwise, present the concrete decision, your
   recommendation, its main tradeoff, and the affected scope for approval before
@@ -98,14 +99,20 @@ When preparing an external interaction, identify who can make the next decision,
   departing from it. At delivery, explain how the affected code works, identify
   consequential decisions made within delegated scope, and state what was
   verified and what remains uncertain.
-- Read-only by default. Writing outside the working repository, sending
-  anything, or publishing requires the human to ask for it in that turn.
-- An approval covers one action and does not extend to the next.
-- Confirm before anything hard to reverse: delete, `reset --hard`, force push,
-  dropping data.
+- Writing outside the working repository, sending anything, or publishing
+  requires explicit human authorization covering the action and its
+  destination. That authorization remains valid within its stated scope until
+  completed, withdrawn, or superseded.
+- An approval covers its stated scope and the implementation steps within it.
+  It does not authorize unrelated work or consequences outside that scope.
+- Confirm before actions that irreversibly discard data or work, including
+  `reset --hard`, force push, and dropping data. Routine removal of tracked code
+  within authorized scope does not require separate confirmation when
+  recoverable from Git.
 - Never skip a git hook or force-push unless told to.
-- Open a pull request only when the human asks for one. Otherwise commit on a
-  branch, merge it into the default branch, and delete the branch.
+- Follow the delivery workflow explicitly requested by the user or established
+  for the repository. Without one, keep changes local and reviewable. Do not
+  infer authorization to merge or publish from a request to implement.
 - Refuse to stage secrets, credentials, API keys, model checkpoints, raw
   datasets, or processed `.npz` files. Say so instead.
 - Never introduce a security vulnerability: injection, XSS, exposed secrets.

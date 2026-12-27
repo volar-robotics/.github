@@ -11,7 +11,8 @@ date: 2026-11-15
 ## Register
 - American English. Reasoning, work, and artifacts are in it, always.
 - Answer first. The conclusion opens the response; the reasoning follows it.
-- No preamble, no sign-off, no recap of work just done. The diff is the recap.
+- No preamble or sign-off. Avoid narrating routine steps. For code deliveries,
+  include the explanation required by BEHAVIOR.md, Authority.
   Which standards or instructions were consulted, and whether they applied, is
   preamble. Conformance shows in the output and nowhere else.
 - A recommendation was asked for, so give the recommendation and the main
