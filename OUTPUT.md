@@ -143,6 +143,52 @@ reads correctly as plain text.
   [collateral repository’s presentation guide](https://github.com/volar-robotics/collateral/tree/main/presentations),
   unless the user or venue specifies a different template.
 
+## Research videos
+
+Experiment and simulation videos share one scientific visual style, with
+standalone and presenter-accompanied versions. Declare the intended version
+before editing.
+
+- Composition: give the main physical scene or simulation the largest panel.
+  When needed, place a sensor or onboard view below left and aligned plots
+  beside it. Use a compact band for operating state, source time and essential
+  current values. Keep panel positions stable throughout a sequence. Omit
+  panels that do not help answer the video's question.
+- Identity: follow the design repository's typography and palette guidelines.
+  Use Montserrat for authored labels, quiet light plot backgrounds, dark text
+  and restrained gridlines. Use Deep Blue for the primary measured or estimated
+  signal, dashed Orange for its reference, and Aqua for secondary signals.
+  Identify additional series explicitly. Pair color with labels or line styles.
+  Orange cursors and outlined points identify the current sample.
+- Evidence framing: keep footage and plots rectangular and preserve their
+  proportions. Place labels on opaque, high-contrast strips without covering
+  the event. Keep branding outside the evidence area. Use direct cuts;
+  transitions must preserve the reading of events.
+- Plots: label quantities, units, series and coordinate frames where ambiguous.
+  Keep comparable axes and scales consistent. Use a shared moving time cursor
+  for synchronized views. Identify full-run traces as context when they reveal
+  samples beyond the current instant.
+- Scientific meaning: identify experiment, simulation and replay explicitly.
+  Distinguish measurements, estimates, commands and ground truth. For
+  simulations, show the relevant geometry and reference frame with a stable
+  camera; identify visual exaggerations.
+- Timing: align views using their source timestamps and disclose unknown
+  alignment. Label speed changes, time-lapse, pauses, omitted intervals and
+  repeated segments. Show source time or sample index when playback time
+  differs from the process being shown.
+- Standalone: establish the question, setup and necessary conditions within
+  the video. Introduce unfamiliar encodings and use brief event annotations.
+  End with the supported observation and its main limitation. Essential
+  meaning must remain available without sound; caption any narration.
+- Presenter-accompanied: retain the labels, units, state and timing needed to
+  read the evidence. Leave explanatory narration to the presenter and avoid
+  duplicating the surrounding slide. Apply the presentation-media requirements
+  in Numbers and figures.
+- Delivery: choose canvas proportions from the evidence layout and destination;
+  do not force every composite into 16:9. Preserve meaningful temporal detail.
+  Check the encoded video at its actual presentation or viewing size for
+  readable labels, synchronization and compression artifacts.
+
 ## Marking uncertainty
 - `[UNVERIFIED: reason]` inline, where a claim has no traceable source.
 - `~~old claim~~ [superseded YYYY-MM-DD by <source>]` where a claim is replaced.
