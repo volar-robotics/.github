@@ -2,6 +2,7 @@
 date: 2026-12-27
 trigger: gap
 target: CODING.md
+resolved: 55ace42edf58c7ed869bf86e4ef762e0a4db372f
 ---
 
 - **Doing:** auditing a robotics repository whose fixed values were spread over a parameter module, a configuration module and single scripts.
