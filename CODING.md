@@ -14,7 +14,8 @@
   current state, in general terms. Never narrate edit history, the discussion
   behind a change, or how the design evolved ("added for X", "changed to fix
   Y", "was X, now Y"): history is read from git and belongs in the commit
-  message.
+  message. A decision record, such as a roadmap, is the exception: it keeps a
+  replaced decision or result visible, marked as superseded per OUTPUT.md.
 - Structure: small functions, single responsibility, explicit data flow.
   Simple, explicit logic: avoid deep nesting, hidden side effects, and magic
   behavior. Prioritize clarity and interpretability over compactness or
