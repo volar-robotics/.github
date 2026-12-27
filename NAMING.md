@@ -24,6 +24,10 @@ Only where a tool requires an identifier: Python and MATLAB modules, functions,
 and variables; YAML and JSON keys; environment variables as `SCREAMING_SNAKE`.
 - Every `.py` and `.m` file, since a kebab module cannot be imported.
 - A directory only if it contains `__init__.py`; every other directory is kebab.
+- Constants are `SCREAMING_SNAKE`. Parameters are words, with the unit and the
+  equation's symbol in a comment; symbols such as `R_C` name only variables
+  inside an equation. Names fixed by an outside tool, such as PX4 parameters,
+  stay as they are.
 
 ## GitHub
 - Repository: `<slug>[-<component>]`, no `volar-` prefix, no verbs. Component

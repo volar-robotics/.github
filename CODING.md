@@ -34,6 +34,17 @@
 - Never leave stubs, placeholder logic, or auto-generated boilerplate in code
   meant to run.
 
+## Parameters and constants
+- A parameter describes a vehicle, a sensor, the environment, or the tuning of a
+  law or model. It is a field of a frozen dataclass in the package's
+  `params.py`, with one dataclass per component and one set of values per
+  vehicle or configuration.
+- A constant is any other fixed value: an address, port, topic, timeout or path,
+  or the setup of one script or test. It sits at the top of the module it
+  belongs to, or in `config.py` if it belongs to none.
+- Each value is written once. A value that follows from others is computed.
+- Vendored and upstream code is exempt.
+
 ## Python
 - Python 3.10+, managed via conda (`environment.yml`).
 - Packaged with `pyproject.toml` and setuptools; layout per NAMING.md.
